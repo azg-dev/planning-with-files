@@ -1,3 +1,5 @@
+> **Fork notice:** pinned to upstream `v3.31.0` (`e400c9c974`). See [FORK.md](FORK.md) for the pin, vetting notes and compatibility. Everything below is upstream's README, unchanged.
+
 <div align="center">
 <img src="media/pwf-banner-v5.webp" alt="PWF: Every task. Every step. Three planning files on a brass-inlaid base beneath an engraved arch" width="100%">
 </div>
